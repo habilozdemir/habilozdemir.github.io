@@ -1,0 +1,1 @@
+Her hakkı saklıdır.
