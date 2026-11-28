@@ -1,6 +1,6 @@
 ---
 layout: default
-description: "İslam mantığı ve sermaye piyasaları üzerine yazılarım ve dijital arşivlerim."
+description: "İslam mantığı ve sermaye piyasalarıyla ilgileniyorum. Sakarya'da ilk ve ortaöğrenimimi tamamladıktan sonra Apple Digital Masters ve Tidal MQA programlarına katılarak çeşitli projelerde görev aldım. 2021'den sonra odağımı finansal piyasalara çevirdim."
 ---
 
 Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.com/habilozdemir/habilozdemir.github.io) inceleyebilir ya da [GitHub](https://github.com/habilozdemir) veya [Primal profilimi](https://primal.net/p/nprofile1qqszldwhqxnh2em55fe2jd8n48zcsr8w85gg8lm6fvr0u85vgv0pfvc8w5p7d) ziyaret edebilirsiniz, ilginize minnet duyuyorum.
