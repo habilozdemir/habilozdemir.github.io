@@ -19,3 +19,5 @@ Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.co
 
 * [Medium](https://medium.com/@habilozdemir)
 * [Substack](https://habilozdemir.substack.com)
+* [Medium 2](https://medium.com/@taassuk-i-talat-ve-fitnat)
+* [Primal](https://primal.net/p/nprofile1qqsv2e8ujvex93z5z2ul2j8u4chczrk93l5j5fqmlrt7z5p6gmwu5rqe7qknh)
