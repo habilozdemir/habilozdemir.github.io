@@ -1,3 +1,8 @@
+---
+layout: default
+description: "İslam mantığı ve sermaye piyasaları üzerine yazılarım ve dijital arşivlerim."
+---
+
 Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.com/habilozdemir/habilozdemir.github.io) inceleyebilir ya da [GitHub](https://github.com/habilozdemir) veya [Primal profilimi](https://primal.net/p/nprofile1qqszldwhqxnh2em55fe2jd8n48zcsr8w85gg8lm6fvr0u85vgv0pfvc8w5p7d) ziyaret edebilirsiniz, ilginize minnet duyuyorum.
 
 ## Güncel Yazılarım
