@@ -14,3 +14,8 @@ Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.co
 * [notes-archive](https://github.com/habilozdemir/notes-archive)
 * [mantik.blog](https://github.com/habilozdemir/mantik.blog)
 * [habil-ozdemirin-yazilari](https://github.com/habilozdemir/habil-ozdemirin-yazilari)
+
+## Anıtlaştırılmış Hesaplarım
+
+* [Medium](https://medium.com/@habilozdemir)
+* [Substack](https://habilozdemir.substack.com)
