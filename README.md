@@ -1,6 +1,6 @@
 Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.com/habilozdemir/habilozdemir.github.io) inceleyebilir ya da [GitHub](https://github.com/habilozdemir) veya [Primal profilimi](https://primal.net/p/nprofile1qqsv2e8ujvex93z5z2ul2j8u4chczrk93l5j5fqmlrt7z5p6gmwu5rqe7qknh) ziyaret edebilirsiniz, ilginize minnet duyuyorum.
 
-## Primal Yazılarım
+## Güncel Yazılarım
 
 * [Dolaylı Çıkarım ve Basit Kıyas](https://primal.net/e/naddr1qvzqqqr4gupzp3tyljfnycky2sftna2gljhzlqgwck87j23yr0ud0c2s8frdmjsvqqvkgmmvv9ukctttv9ex6ttkv5kkyctnd96z66mev9es8n4ufn)
 
