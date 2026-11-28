@@ -1,5 +1,4 @@
 ---
-layout: default
 description: "İslam mantığı ve sermaye piyasalarıyla ilgileniyorum. Sakarya'da ilk ve ortaöğrenimimi tamamladıktan sonra Apple Digital Masters ve Tidal MQA programlarına katılarak çeşitli projelerde görev aldım. 2021'den sonra odağımı finansal piyasalara çevirdim."
 ---
 
