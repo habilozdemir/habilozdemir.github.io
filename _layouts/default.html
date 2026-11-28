@@ -1,24 +1,20 @@
 <!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    {% assign temiz_metin = content | replace: '</p>', ' ' | replace: '<br>', ' ' | strip_html | strip_newlines | replace: '  ', ' ' | strip %}
-    {% assign first_line = temiz_metin | truncate: 65 %}
-    {% assign meta_desc = temiz_metin | truncate: 155 %}
-    {% if page.name == 'README.md' %}
-      <title>Habil Özdemir | Yazar</title>
-      <meta name="description" content="İslam mantığı ve sermaye piyasalarıyla ilgileniyorum. Sakarya'da ilk ve ortaöğrenimimi tamamladıktan sonra Apple Digital Masters ve Tidal MQA programlarına katılarak çeşitli projelerde görev aldım. 2021'den sonra odağımı finansal piyasalara çevirdim.">
-    {% else %}
-      <title>{{ first_line }} | Habil Özdemir</title>
-      <meta name="description" content="{{ meta_desc }}">
-    {% endif %}
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      <h1><a href="{{ '/' | absolute_url }}">Habil Özdemir</a></h1>
-      {{ content }}
-    </div>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+</head>
+<body>
+  <header>
+    <h1><a href="/">{{ site.title }}</a></h1>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+</body>
 </html>
