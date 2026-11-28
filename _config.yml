@@ -1,3 +1,5 @@
+title: "Habil Özdemir | Yazar"
+description: "İslam mantığı, sermaye piyasaları ve dijital arşiv çalışmaları."
 url: "https://habilozdemir.github.io"
 include: [".well-known"]
 plugins: [jekyll-sitemap]
