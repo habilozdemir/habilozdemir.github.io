@@ -28,4 +28,4 @@ Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.co
 
 ***
 
-**30 Kasım 2026**, **01.12**: Mantık çalışmalarım başta olmak üzere pek çok çalışmamı toplamaya çalıştım. Bunun mümkün olduğunu düşünsem de devam etmeme ihtimalini de içinde barındıran bir duraksama dönemine girmeye karar verdim. Arşivleme çalışmalarımı durduruyorum. Mümkün olduğunca Primal adresimde yazmaya devam edeceğim.
+**30 Kasım 2026**, **01.12** (**UTC**+**3**): Mantık çalışmalarım başta olmak üzere pek çok çalışmamı toplamaya çalıştım. Bunun mümkün olduğunu düşünsem de devam etmeme ihtimalini de içinde barındıran bir duraksama dönemine girmeye karar verdim. Arşivleme çalışmalarımı durduruyorum. Mümkün olduğunca Primal adresimde yazmaya devam edeceğim.
