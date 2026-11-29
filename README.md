@@ -24,3 +24,4 @@ Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.co
 * [Medium 2](https://medium.com/@taassuk-i-talat-ve-fitnat)
 * [Primal](https://primal.net/p/nprofile1qqsv2e8ujvex93z5z2ul2j8u4chczrk93l5j5fqmlrt7z5p6gmwu5rqe7qknh)
 * [Bear Blog](https://habil.bearblog.dev)
+* [Blogger](http://mantiknotlarim.blogspot.com)
