@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24657798.svg)](https://doi.org/10.5281/zenodo.24657454)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24657454.svg)](https://doi.org/10.5281/zenodo.24657454)
 
 Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.com/habilozdemir/habilozdemir.github.io) inceleyebilir ya da [GitHub](https://github.com/habilozdemir) veya [Primal profilimi](https://primal.net/p/nprofile1qqszldwhqxnh2em55fe2jd8n48zcsr8w85gg8lm6fvr0u85vgv0pfvc8w5p7d) ziyaret edebilirsiniz, ilginize minnet duyuyorum.
 
