@@ -10,7 +10,7 @@ Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.co
 
 ***
 
-## Arşivlerim
+### Arşivlerim
 
 * [quran-digital-archive](https://archive.softwareheritage.org/swh:1:dir:b7d5dab8a2f5d0519e34bb5dc851212fd31f7ead;origin=https://github.com/habilozdemir/quran-digital-archive;visit=swh:1:snp:207e2c74f62d4151dcb8d5668dc25090909434b4;anchor=swh:1:rev:aa157fe5009c12000f425b6f901e42bf5d9f8281)
 * [nostr-archive](https://archive.softwareheritage.org/swh:1:dir:a7c49cb590c30c16802a53209cb99d9c4ceafe0b;origin=https://github.com/habilozdemir/nostr-archive;visit=swh:1:snp:5d6946767825191b4d26f36d3f925cf28eb99579;anchor=swh:1:rev:23ab610b68e6d1aedf4bd7243daac1ce2c7aad85)
@@ -21,7 +21,7 @@ Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.co
 * [mantik.blog](https://archive.softwareheritage.org/swh:1:dir:9fd9e12fbb2e046d7745eed3e5b4d9b50a9f8c8d;origin=https://github.com/habilozdemir/mantik.blog;visit=swh:1:snp:028ccb4e55cfd8285e59b5eaad4d709026475b94;anchor=swh:1:rev:736566d56adfb29c939a218fc3151b55b6c19aff)
 * [habil-ozdemirin-yazilari](https://archive.softwareheritage.org/swh:1:dir:d15b14bfa05b6bb753aeb5a985f4b4d098d07c7d;origin=https://github.com/habilozdemir/habil-ozdemirin-yazilari;visit=swh:1:snp:d6a2928375bc5ad4efa176a41879f1ff15184ad0;anchor=swh:1:rev:cb8862175584c71e0ac86e4458d518cc859af8ba)
 
-## Anıtlaştırılmış Hesaplarım
+### Anıtlaştırılmış Hesaplarım
 
 * [Medium](https://medium.com/@habilozdemir)
 * [Substack](https://habilozdemir.substack.com)
