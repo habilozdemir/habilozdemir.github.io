@@ -8,7 +8,8 @@ Nostr ile merkeziyetsiz olarak yedekleniyor. GitHub [deposunu](https://github.co
 
 **Ekleme**, **30 Kasım 2026**, **03**.**17** (**UTC**+**3**): "TUTKU VE MANTIK" başlıklı, 30.11.2026, TSİ 03.01 tarihli notumun ilk iki cümlesini buraya eklemek istedim: "Beni tutkumdan uzaklaştıran her şeyle arama mesafe koydum. Böyle olmasaydı, arşivleme çalışmalarıma devam ederdim." Notun görsel arşiv kaydına [buradan](https://habilozdemir.github.io/PrimalSharedImage_1795998350969.png) ulaşabilirsiniz.
 
-**30 Kasım 2026**, **22**.**42** (**UTC**+**3**): Bugün itibarıyla, yeni çalışmamın 16 kısa yazısı tamamlanmış durumda. Kasım ayı derlemesi yapmayı düşünüyorum. Mümkünse her ay derlemeler yayımlayacağım. 30 Kasım 2026, 01.12 (UTC+3) tarihli notumda değindiğim Primal hesabımda (dolayısıyla Nostr altyapısında) üretmeye ve ürettiklerimi aylık olarak derlemeye devam ediyorum.
+**30 Kasım 2026**, **22**.**42** (**UTC**+**3**): Bugün itibarıyla, yeni çalışmamın 16 kısa yazısı tamamlanmış durumda. Kasım ayı derlemesi yapmayı düşünüyorum. Mümkünse her ay derlemeler yayımlayacağım. [30 Kasım 2026, 01.12 (UTC+3)](https://habilozdemir.github.io/#:~:text=30%20Kas%C4%B1m%202026%2C%2001.12%20(UTC%2B3)%3A%20Mant%C4%B1k%20%C3%A7al%C4%B1%C5%9Fmalar%C4%B1m,adresimde%20yazmaya%20devam%20edece%C4%9Fim.
+) tarihli notumda değindiğim Primal hesabımda (dolayısıyla Nostr altyapısında) üretmeye ve ürettiklerimi aylık olarak derlemeye devam ediyorum.
 
 ***
 
