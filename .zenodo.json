@@ -1,8 +1,13 @@
 {
+  "upload_type": "publication",
+  "publication_type": "other",
   "creators": [
     {
       "name": "Özdemir, Habil",
       "orcid": "0009-0000-6293-8385"
     }
-  ]
+  ],
+  "language": "tur",
+  "access_right": "open",
+  "license": "CC-BY-4.0"
 }
