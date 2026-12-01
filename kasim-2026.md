@@ -1,4 +1,4 @@
-Kullanıcı adı “simurg” olan bu hesabın 2026 yılı Kasım ayı paylaşımlarının derlenmesiyle oluşturulmuştur.
+2026 yılı Kasım ayı paylaşımlarının derlenmesiyle oluşturulmuştur.
 
 ZİNCİRLEME KIYAS, DOLAYLI ÇIKARIM VE BASİT KIYAS
 
