@@ -1,6 +1,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24657454.svg)](https://doi.org/10.5281/zenodo.24657454)
 
-[Software Heritage](https://archive.softwareheritage.org/swh:1:dir:bdde7745826494728cb96f34ad0dad7942c7c23c;origin=https://github.com/habilozdemir/habilozdemir.github.io;visit=swh:1:snp:bec328e1733eee84cc10abef67faa015f15b2bfc;anchor=swh:1:rev:a50214fe492bcbeef8055a3bb653470c567aa0a0) ile yedekleniyor. [GitHub deposunu](https://github.com/habilozdemir/habilozdemir.github.io) inceleyebilir ya da [Primal profilimi](https://primal.net/p/nprofile1qqszldwhqxnh2em55fe2jd8n48zcsr8w85gg8lm6fvr0u85vgv0pfvc8w5p7d) ziyaret edebilirsiniz, ilginize minnet duyuyorum.
+[Software Heritage](https://archive.softwareheritage.org/swh:1:dir:76e89d3f45ccb389fe6478ae510d0e0e29726a08;origin=https://github.com/habilozdemir/habilozdemir.github.io;visit=swh:1:snp:7f4e9120fe94e99365b37b326954b7f509082731;anchor=swh:1:rev:c4221fe897ee4ddc090345296566e160ec617d6b) ile yedekleniyor. [GitHub deposunu](https://github.com/habilozdemir/habilozdemir.github.io) inceleyebilir ya da [Primal profilimi](https://primal.net/p/nprofile1qqszldwhqxnh2em55fe2jd8n48zcsr8w85gg8lm6fvr0u85vgv0pfvc8w5p7d) ziyaret edebilirsiniz, ilginize minnet duyuyorum.
 
 ***
 
